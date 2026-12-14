@@ -4,6 +4,4 @@ matplotlib
 seaborn
 scipy
 yfinance
-jupyter
-nbconvert
-ipykernel
+markdown

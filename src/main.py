@@ -2,8 +2,11 @@
 import pandas as pd
 
 import analysis as an
+import build_report
 import data
 import features as ft
+import figures
+import tables as tb
 
 OUT_DIR = data.ROOT / "data" / "processed"
 
@@ -40,6 +43,9 @@ if __name__ == "__main__":
     tables = build()
     print(data.validation_checks(tables["raw"]).to_string(index=False))
     save(tables)
+    figures.make_all(tables)
+    tb.make_all(tables)
+    build_report.build()
     for name in ["bets", "players", "games", "time"]:
         print(f"{name:8s} {tables[name].shape}")
-    print(f"zapisano do {OUT_DIR}")
+    print(f"zapisano do {OUT_DIR}, wykresy do {figures.IMG_DIR}")

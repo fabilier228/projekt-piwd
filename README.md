@@ -2,8 +2,7 @@
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-.venv/bin/python src/main.py                                        # pipeline -> data/processed/*.csv
-.venv/bin/jupyter nbconvert --to html --execute report.ipynb        # raport -> report.html
+.venv/bin/python src/main.py     # pipeline -> data/processed/*.csv, report/img, report/tables, report/report.html
 ```
 
 | plik | rola |
@@ -14,5 +13,6 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 | `src/features.py` | nowe zmienne: tabele `bets`, `players`, `games`, `time` |
 | `src/analysis.py` | obserwacje nietypowe, braki/imputacja, rankingi, selekcja, słownik zmiennych |
 | `src/main.py` | uruchamia całość i zapisuje wyniki |
-| `report.ipynb` / `report.html` | raport (PL) z kodem, tabelami i wykresami |
+| `src/figures.py`, `src/tables.py` | wykresy (`report/img/`) i tabele (`report/tables/`, `key_numbers.json`) do raportu |
+| `report/report.md` | tekst raportu (PL); `src/build_report.py` składa z niego samodzielny `report/report.html` |
 | `data/processed/` | `bets`, `players`, `games`, `time`, zbiory `sel_*` pod pytania, `selection.csv`, `dictionary.csv` |

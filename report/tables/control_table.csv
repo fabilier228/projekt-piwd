@@ -1,0 +1,10 @@
+zmienna,typ,poziom pomiaru,unikalne,braki,% brakow,min,max
+Id,int64,nominalny (identyfikator),50000,0,0.0,854,26978524
+GameID,int64,nominalny (identyfikator),42152,0,0.0,3294811,3436562
+Username,string,nominalny,4149,0,0.0,n/d,n/d
+Bet,float64,stosunkowy,2758,0,0.0,1.0,1000000.0
+CashedOut,float64,stosunkowy,478,21266,42.532,1.0,126.0
+Bonus,float64,stosunkowy,722,21266,42.532,0.0,12.14
+Profit,float64,przedzialowy,9057,21266,42.532,0.0,1175993.1
+BustedAt,float64,stosunkowy,3472,0,0.0,0.0,251025.13
+PlayDate,string,przedzialowy (czas),42152,0,0.0,2016-10-31T15:38:43Z,2016-12-10T20:09:12Z

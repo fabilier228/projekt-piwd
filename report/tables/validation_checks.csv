@@ -1,0 +1,19 @@
+regula,liczba naruszen
+duplikaty Id,0
+"duplikaty pary (Username, GameID)",0
+pelne duplikaty wierszy (bez Id),0
+Bet <= 0,0
+Bet niecalkowity,0
+BustedAt == 0 (niemozliwy mnoznik),540
+0 < BustedAt < 1,0
+CashedOut < 1,0
+CashedOut > BustedAt,0
+wygrana przy BustedAt <= 1,2
+Bonus < 0,0
+Profit < 0 przy wygranej,0
+Profit != wzor (poza tolerancja zaokraglen),0
+Profit != wzor (dowolna roznica > 0.02),2096
+niespojny wzorzec brakow CashedOut/Bonus/Profit,0
+gry z roznym BustedAt w obrebie GameID,0
+Username pusty,0
+Username z bialymi znakami na brzegach,0

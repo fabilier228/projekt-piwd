@@ -1,0 +1,7 @@
+zmienna,skala,Tukey k=1.5,Tukey k=3,Tukey k=3 skoryg.,3 sigma
+bet_usd,surowa,8831,7149,5151,335
+bet_usd,log10,473,0,0,268
+BustedAt,surowa,6158,4175,2642,18
+BustedAt,log10,2453,480,35,930
+CashedOut,surowa,2460,1592,1198,423
+CashedOut,log10,2069,1159,142,534

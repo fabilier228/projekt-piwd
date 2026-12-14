@@ -1,0 +1,4 @@
+regula,liczba naruszen
+BustedAt == 0 (niemozliwy mnoznik),540
+wygrana przy BustedAt <= 1,2
+Profit != wzor (dowolna roznica > 0.02),2096

@@ -1,0 +1,7 @@
+pytania,plik,filtr,rekordy
+"P1, P2, P9",sel_first_bets.csv,gracze z > 3 zakladami - mozna porownac 3 pierwsze zaklady z kolejnymi,1993
+P3,sel_cost_per_hour.csv,gracze z >= 20 zakladami - stabilniejszy szacunek kosztu godziny,643
+"P4, P10",bets.csv,wszystkie zaklady - zmienne kalendarzowe i kwoty w USD (agregat: time.csv),50000
+"P5, P8",sel_prev_bet.csv,"zaklady majace poprzednika, u graczy z >= 5 zakladami",43888
+P6,players.csv,wszyscy gracze - udzial w obrocie,4149
+P7,bets.csv,wszystkie zaklady; cashout_or_bust + cashout_censored (przegrana = cenzura prawostronna),50000

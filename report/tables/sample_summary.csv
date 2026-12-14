@@ -1,0 +1,12 @@
+miara,wartosc
+rekordy,50000.0
+gracze,4149.0
+gry w probce,42152.0
+zakres GameID (gry rozegrane w okresie),141752.0
+% gier z zakresu obecnych w probce,29.736441108414695
+srednio graczy z probki na gre,1.1861833364964889
+mediana odstepu (w grach) miedzy kolejnymi zakladami gracza,500.0
+pary kolejnych zakladow gracza w sasiednich grach,87.0
+% takich par,0.18974504372859916
+gracze z 1 zakladem,1216.0
+gracze z >= 20 zakladami,643.0
